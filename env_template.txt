@@ -1,0 +1,23 @@
+# API Keys for Scammer Deceiver
+OPENAI_API_KEY=your_openai_api_key_here
+ELEVENLABS_API_KEY=your_elevenlabs_api_key_here
+TWILIO_ACCOUNT_SID=your_twilio_account_sid_here
+TWILIO_AUTH_TOKEN=your_twilio_auth_token_here
+
+# Server Configuration
+WEBHOOK_URL=https://your-domain.com  # Your public URL for webhooks (use ngrok for testing)
+PHONE_NUMBER=+1234567890  # Your Twilio phone number
+
+# Settings
+AUTO_ANSWER=true
+SCREENING_ENABLED=true
+MAX_CALL_DURATION=30  # minutes
+
+# Voice Settings
+VOICE_PROVIDER=elevenlabs  # or 'twilio' for basic voices
+VOICE_STABILITY=0.7
+VOICE_SIMILARITY=0.8
+
+# Logging
+LOG_CONVERSATIONS=true
+LOG_DIRECTORY=./logs
